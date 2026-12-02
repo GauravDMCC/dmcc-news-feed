@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-01T06:29:55.762184+00:00",
+  "updated": "2026-12-02T04:02:37.886855+00:00",
   "source": "https://dmcc.ae/latest-news/rss.xml",
   "items": [
+    {
+      "title": "UAE Issues its First Live Digital Kimberley Process Certificate",
+      "link": "https://dmcc.ae/latest-news/uae-issues-its-first-live-digital-kimberley-process-certificate",
+      "date": "2026-12-01T07:59:00+00:00",
+      "image": "https://dmcc.ae/hubfs/DMCC%20News%20-%202026/Digital%20KP%20Certificate%20-%201%20December%202026/KP%20News%20Page%20Collage%20(2).png",
+      "description": "The UAE Kimberley Process Office issued the digital certificate through Verifico alongside the required paper certificate, putting work begun during the UAE’s 2024 Chairmanship into practice. Ahmed Bin Sulayem presented framed copies to the Kimberley Process Chair and Ghana’s Vice-Chair representative at the 2026 Plenary in New Delhi. The…"
+    },
     {
       "title": "DMCC Concludes 14th Dubai Precious Metals Conference as DGCX Physically Settles 2.4 Tonnes of Gold Through Same-Day Contract",
       "link": "https://dmcc.ae/latest-news/dmcc-concludes-14th-dubai-precious-metals-conference-as-dgcx-physically-settles-2.4-tonnes-of-gold-through-same-day-contract",
@@ -64,13 +71,6 @@
       "date": "2026-09-25T05:07:26+00:00",
       "image": "https://dmcc.ae/hubfs/MFTL/MFTL%20-%202026/MFTL%20Live%20+/MFTL%20London%20x%20IoD%20-%2023%20March%202026/PR/260924-London-DMCC-IOD-ProHeadshots-037%20(1).jpg",
       "description": "DMCC records 7.7% growth in British companies over the past 12 months, taking its UK business community to over 2,250 companies British companies account for approximately 8.5% of DMCC’s business community London roadshow highlights opportunities for British companies to access high-growth markets through Dubai as UK-GCC free trade agreem…"
-    },
-    {
-      "title": "DMCC Establishes Foundations Regulations to Expand Private Wealth and Structuring Offering for Members",
-      "link": "https://dmcc.ae/latest-news/dmcc-establishes-foundations-regulations-to-expand-private-wealth-and-structuring-offering-for-members",
-      "date": "2026-09-23T07:56:32+00:00",
-      "image": "https://dmcc.ae/hubfs/DMCC%20News%20-%202026/DMCC%20Foundation%20-%2023%20September%202026/DMCC%20-%20Foundations%20-%20Burj%202020%20-%20Tile.jpeg",
-      "description": "DMCC formally establishes Foundations Regulations following announcement of planned framework in June New framework provides a flexible, internationally aligned structure for succession planning, long-term asset holding, wealth preservation and governance Offering targeted at high-net-worth individuals, family offices, entrepreneurs and i…"
     }
   ]
 }
